@@ -157,7 +157,7 @@
             console.error(err);
             if (btnText) btnText.textContent = 'Send Message';
             if (submitBtn) submitBtn.disabled = false;
-            alert('Error ' + (err.status || '') + ': ' + (err.text || err.message || 'unknown'));
+            alert('Something went wrong. Email: shantanubiswas5555@gmail.com');
           });
       } else {
         setTimeout(() => {
